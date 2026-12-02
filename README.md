@@ -15,6 +15,6 @@ npm run lint
 npm run build
 ```
 
-`npm run build` 會先執行 Vitest，再用 webpack 建置。Vercel 從 `main` 建置正式站。
+`npm run build` 會先執行 Vitest，再用 webpack 建置。更新案例後可用 `npm run check:project-links` 驗證公開站點、範例與 App 下載入口。Vercel 從 `main` 建置正式站。
 
 [維護指南](docs/README.md) · [開發紀錄](docs/development-retrospective.md)
