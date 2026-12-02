@@ -373,18 +373,18 @@ export const projects: Project[] = [
     ],
     links: {
       github: "https://github.com/lamb-liver/appforsale",
-      demo: "https://github.com/lamb-liver/appforsale/releases/download/v2.1.4/StallPOS-2.1.4.apk",
+      demo: "https://github.com/lamb-liver/appforsale/releases/download/v2.1.6/StallPOS-2.1.6.apk",
     },
     installGuide: {
-      lead: "免費給攤友用，不是 Play 商店 App。請只從本頁或 GitHub Release 下載 StallPOS 2.1.4。",
+      lead: "免費給攤友用，不是 Play 商店 App。請只從本頁或 GitHub Release 下載 StallPOS 2.1.6。",
       steps: [
         "用手機瀏覽器點「下載 App」。",
         "若跳出「禁止安裝未知應用程式」：設定 → 應用程式 → 特殊應用程式存取 → 安裝未知的應用程式 → 只打開「Chrome」或「檔案」。不要開開發人員選項。",
         "若 Play 保護說沒看過：優先選「仍要安裝」或「送出掃描」。沒有該選項才暫時關掉 Play 商店 → 頭像 → Play 保護 →「使用 Play 保護機制掃描應用程式」，裝完立刻再打開。只關這一次、只為這一個檔。",
       ],
-      fileName: "StallPOS-2.1.4.apk",
+      fileName: "StallPOS-2.1.6.apk",
       sha256:
-        "6ecc32004fbd2ced0e193b23d42d7ff1f37a16173f0cc5df2e7ee0d141559cbd",
+        "38021f3f839aafe18e324bb0adaaec7c564e6be71e9d57cd2cfa2a4e6986216a",
       certSha256:
         "BBCBA8463E3CCAE537AF154D26A58317E47544811CEFA7AEA411355B8B219CD8",
       playTestingNote: "Play 內部測試尚未開放，有連結後會改在這裡。",
