@@ -37,6 +37,8 @@ git diff --check
 
 ## 維護
 
+更新案例後可執行 `npm run check:project-links`。指令檢查案例中的公開網址，並報告失效的入口。
+
 痛包規劃與擺飾規劃案例已介紹常見板型、層架尺寸和徽章清單互通。新增案例或修改案例描述時，請核對相應工具的公開功能與連結。
 
 新增專案時改 `lib/projects.ts`，tag 要存在於 `lib/site.ts` 的 `skillGroups`，或明確加入 `PROJECT_ONLY_TAGS`。
